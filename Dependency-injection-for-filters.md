@@ -37,7 +37,7 @@ public class LogFilter : IActionFilter
 ```
 
 
-* To apply this filter to an action or controller we need to specify a binding. But unlike other bindings, filters require that BindFilter is used instead of the normal Bind. Additionally, the type of the filter you have to specify the filter scope and the filter order. More information about these two parameters can be found "Brad Wilsons Blog":http://bradwilson.typepad.com/blog/2010/07/service-location-pt4-filters.html.
+* To apply this filter to an action or controller we need to specify a binding. But unlike other bindings, filters require that BindFilter is used instead of the normal Bind. Additionally, the type of the filter you have to specify the filter scope and the filter order. More information about these two parameters can be found "Brad Wilsons Blog": http://bradwilson.typepad.com/blog/2010/07/service-location-pt4-filters.html.
 
 
 * In the example below the LogFilter is applied to every action and configured with the log level info.
