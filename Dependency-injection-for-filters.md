@@ -1,4 +1,3 @@
-Welcome to the VanillaDataScienceServices wiki!
 
         var message = string.Format(
                 CultureInfo.InvariantCulture,
